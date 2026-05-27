@@ -1,0 +1,34 @@
+# ── Core Framework ────────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+httpx
+
+# ── Streamlit Frontend ─────────────────────────────────────────────────────────
+streamlit>=1.37.0
+plotly
+
+# ── AI — Groq SDK (pure Python, no compilation needed) ───────────────────────
+groq>=0.9.0
+
+# ── RAG / Vector Store ────────────────────────────────────────────────────────
+chromadb
+sentence-transformers
+
+# ── Data / Utilities ──────────────────────────────────────────────────────────
+pydantic>=2.7.1
+pydantic-settings>=2.3.0
+python-dotenv
+tiktoken
+
+# ── Audio Processing ──────────────────────────────────────────────────────────
+pydub
+
+# ── Export ────────────────────────────────────────────────────────────────────
+python-docx
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+python-dateutil
+loguru
+static-ffmpeg
+audioop-lts; python_version >= '3.13'
